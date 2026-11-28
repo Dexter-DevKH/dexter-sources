@@ -1,11 +1,11 @@
 /**
- * DexterDevKH Apps — Production Bun Bundler
+ * Dexter-DevKH Apps — Production Bun Bundler
  * Compiles TypeScript source modules into optimized, minified production assets.
  */
 
 import { gzipSync } from 'zlib';
 
-console.log('⚡ Building DexterDevKH Apps web portal with Bun...');
+console.log('⚡ Building Dexter-DevKH Apps web portal with Bun...');
 const startTime = performance.now();
 
 try {

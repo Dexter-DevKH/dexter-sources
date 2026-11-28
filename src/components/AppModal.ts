@@ -155,7 +155,7 @@ export class AppModal {
         const specDate = document.getElementById('specDate');
 
         if (specBundle) specBundle.textContent = app.bundleIdentifier || '-';
-        if (specDev) specDev.textContent = app.developerName || 'DexterDevKH';
+        if (specDev) specDev.textContent = app.developerName || 'Dexter-DevKH';
         if (specSize) specSize.textContent = sizeFormatted;
         if (specDate) specDate.textContent = formattedDate;
 

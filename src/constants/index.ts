@@ -1,8 +1,8 @@
 import type { SourceManifest, SideloadClientKey } from '../types';
 
-export const DEFAULT_SOURCE_URL = 'https://dexterdevkh.github.io/dexter-sources/sources.json';
-export const DTKACE_SOURCE_URL = 'https://dexterdevkh.github.io/dexter-sources/dtkace.json';
-export const PORTAL_URL = 'https://dexterdevkh.github.io/dexter-sources/';
+export const DEFAULT_SOURCE_URL = 'https://dexter-devkh.github.io/dexter-sources/sources.json';
+export const DTKACE_SOURCE_URL = 'https://dexter-devkh.github.io/dexter-sources/dtkace.json';
+export const PORTAL_URL = 'https://dexter-devkh.github.io/dexter-sources/';
 
 export const SOURCE_PRESETS: Record<string, { url: string; label: string; tabId: string }> = {
     main: {
@@ -36,8 +36,8 @@ export const LOCAL_APP_ICONS: Record<string, string> = {
 
 export const FALLBACK_MANIFESTS: Record<'main' | 'dtkace', SourceManifest> = {
     main: {
-        name: 'DexterDevKH Apps',
-        identifier: 'com.dexterdevkh.source',
+        name: 'Dexter-DevKH Apps',
+        identifier: 'com.dexter-devkh.source',
         website: DEFAULT_SOURCE_URL,
         subtitle: 'Official SideStore, Feather, and AltStore Source.',
         description: 'High-performance curated iOS apps including DTLite Plus and DexTube Music.',
@@ -57,7 +57,7 @@ export const FALLBACK_MANIFESTS: Record<'main' | 'dtkace', SourceManifest> = {
             {
                 name: 'DTLite Plus',
                 bundleIdentifier: 'com.google.ios.youtube',
-                developerName: 'DexterDevKH',
+                developerName: 'Dexter-DevKH',
                 subtitle: 'Enhanced YouTube client with ad-blocking & background play',
                 localizedDescription: 'Official iOS release of DTLite Plus featuring ad-blocking, background playback, and SponsorBlock.',
                 iconURL: 'icons/dtlite.png',
@@ -65,12 +65,12 @@ export const FALLBACK_MANIFESTS: Record<'main' | 'dtkace', SourceManifest> = {
                 size: 151151311,
                 screenshots: {
                     iphone: [
-                        { width: 1242, height: 2556, imageURL: 'https://raw.githubusercontent.com/DexterDevKH/DTLite/main/Resources/scr1.jpg' },
-                        { width: 1242, height: 2556, imageURL: 'https://raw.githubusercontent.com/DexterDevKH/DTLite/main/Resources/scr2.jpg' },
-                        { width: 1242, height: 2556, imageURL: 'https://raw.githubusercontent.com/DexterDevKH/DTLite/main/Resources/scr3.jpg' },
-                        { width: 1242, height: 2556, imageURL: 'https://raw.githubusercontent.com/DexterDevKH/DTLite/main/Resources/scr4.jpg' },
-                        { width: 1242, height: 2556, imageURL: 'https://raw.githubusercontent.com/DexterDevKH/DTLite/main/Resources/scr5.jpg' },
-                        { width: 1242, height: 2556, imageURL: 'https://raw.githubusercontent.com/DexterDevKH/DTLite/main/Resources/scr6.jpg' }
+                        { width: 1242, height: 2556, imageURL: 'https://raw.githubusercontent.com/Dexter-DevKH/DTLite/main/Resources/scr1.jpg' },
+                        { width: 1242, height: 2556, imageURL: 'https://raw.githubusercontent.com/Dexter-DevKH/DTLite/main/Resources/scr2.jpg' },
+                        { width: 1242, height: 2556, imageURL: 'https://raw.githubusercontent.com/Dexter-DevKH/DTLite/main/Resources/scr3.jpg' },
+                        { width: 1242, height: 2556, imageURL: 'https://raw.githubusercontent.com/Dexter-DevKH/DTLite/main/Resources/scr4.jpg' },
+                        { width: 1242, height: 2556, imageURL: 'https://raw.githubusercontent.com/Dexter-DevKH/DTLite/main/Resources/scr5.jpg' },
+                        { width: 1242, height: 2556, imageURL: 'https://raw.githubusercontent.com/Dexter-DevKH/DTLite/main/Resources/scr6.jpg' }
                     ]
                 },
                 appPermissions: {
@@ -85,7 +85,7 @@ export const FALLBACK_MANIFESTS: Record<'main' | 'dtkace', SourceManifest> = {
                         version: '21.44.4',
                         date: '2026-11-03',
                         localizedDescription: 'Version 21.44.4 release featuring ad-blocking and SponsorBlock.',
-                        downloadURL: 'https://github.com/DexterDevKH/DTLite/releases/download/ytp-v6.0-21.44.4/DTLitePlus_v6.0_21.44.4.ipa',
+                        downloadURL: 'https://github.com/Dexter-DevKH/DTLite/releases/download/ytp-v6.0-21.44.4/DTLitePlus_v6.0_21.44.4.ipa',
                         size: 151151311,
                         minOSVersion: '16.0'
                     }
@@ -94,7 +94,7 @@ export const FALLBACK_MANIFESTS: Record<'main' | 'dtkace', SourceManifest> = {
             {
                 name: 'DexTube Music',
                 bundleIdentifier: 'com.google.ios.youtubemusic',
-                developerName: 'DexterDevKH',
+                developerName: 'Dexter-DevKH',
                 subtitle: 'High-fidelity music streaming, background audio & lyrics',
                 localizedDescription: 'Official iOS release of DTMusicUltimate (DexTube Music) featuring background audio, ad-free listening, and lossless presets.',
                 iconURL: 'icons/dtmusicultimate.png',
@@ -102,9 +102,9 @@ export const FALLBACK_MANIFESTS: Record<'main' | 'dtkace', SourceManifest> = {
                 size: 107672160,
                 screenshots: {
                     iphone: [
-                        { width: 1000, height: 2060, imageURL: 'https://raw.githubusercontent.com/DexterDevKH/DTMusicUltimate/main/Resources/scrn1.png' },
-                        { width: 1000, height: 2060, imageURL: 'https://raw.githubusercontent.com/DexterDevKH/DTMusicUltimate/main/Resources/scrn2.png' },
-                        { width: 1000, height: 2060, imageURL: 'https://raw.githubusercontent.com/DexterDevKH/DTMusicUltimate/main/Resources/scrn3.png' }
+                        { width: 1000, height: 2060, imageURL: 'https://raw.githubusercontent.com/Dexter-DevKH/DTMusicUltimate/main/Resources/scrn1.png' },
+                        { width: 1000, height: 2060, imageURL: 'https://raw.githubusercontent.com/Dexter-DevKH/DTMusicUltimate/main/Resources/scrn2.png' },
+                        { width: 1000, height: 2060, imageURL: 'https://raw.githubusercontent.com/Dexter-DevKH/DTMusicUltimate/main/Resources/scrn3.png' }
                     ]
                 },
                 appPermissions: {
@@ -119,7 +119,7 @@ export const FALLBACK_MANIFESTS: Record<'main' | 'dtkace', SourceManifest> = {
                         version: '9.43.2',
                         date: '2026-10-26',
                         localizedDescription: 'Version 9.43.2 release.',
-                        downloadURL: 'https://github.com/DexterDevKH/DTMusicUltimate/releases/download/dtm-9.43.2/DTMusicUltimate_9.43.2.ipa',
+                        downloadURL: 'https://github.com/Dexter-DevKH/DTMusicUltimate/releases/download/dtm-9.43.2/DTMusicUltimate_9.43.2.ipa',
                         size: 107672160,
                         minOSVersion: '16.0'
                     }
@@ -128,8 +128,8 @@ export const FALLBACK_MANIFESTS: Record<'main' | 'dtkace', SourceManifest> = {
         ]
     },
     dtkace: {
-        name: 'DexterDevKH Apps (DTKACE)',
-        identifier: 'com.dexterdevkh.dtkace.source',
+        name: 'Dexter-DevKH Apps (DTKACE)',
+        identifier: 'com.dexter-devkh.dtkace.source',
         website: DTKACE_SOURCE_URL,
         subtitle: 'Official SideStore, Feather, and AltStore Source for DTKACE Plus.',
         description: 'High-performance curated iOS app: DTKACE Plus with YTKACE tweak engine & 12 modular extensions.',
@@ -149,7 +149,7 @@ export const FALLBACK_MANIFESTS: Record<'main' | 'dtkace', SourceManifest> = {
             {
                 name: 'DTKACE Plus',
                 bundleIdentifier: 'com.google.ios.youtube',
-                developerName: 'DexterDevKH',
+                developerName: 'Dexter-DevKH',
                 subtitle: 'Enhanced YouTube with YTKACE tweak engine & 12 modular extensions',
                 localizedDescription: 'Official iOS release of DTKACE Plus featuring YTKACE, up to 4K media downloads, Picture-in-Picture, SponsorBlock, dislike restoration, and pure dark OLED mode.',
                 iconURL: 'icons/dtkace.png',
@@ -174,7 +174,7 @@ export const FALLBACK_MANIFESTS: Record<'main' | 'dtkace', SourceManifest> = {
                         version: '21.44.4',
                         date: '2026-11-03',
                         localizedDescription: 'Version 21.44.4 release featuring YTKACE tweak engine.',
-                        downloadURL: 'https://github.com/DexterDevKH/DTKACE/releases/download/dtk-v21.44.4/DTKACEPlus_v21.44.4.ipa',
+                        downloadURL: 'https://github.com/Dexter-DevKH/DTKACE/releases/download/dtk-v21.44.4/DTKACEPlus_v21.44.4.ipa',
                         size: 134704274,
                         minOSVersion: '16.0'
                     }

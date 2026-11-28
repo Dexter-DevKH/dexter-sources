@@ -1,7 +1,7 @@
 {
-  "name": "DexterDevKH Apps (DTKACE)",
-  "identifier": "com.dexterdevkh.dtkace.source",
-  "website": "https://dexterdevkh.github.io/dexter-sources/?source=dtkace",
+  "name": "Dexter-DevKH Apps (DTKACE)",
+  "identifier": "com.dexter-devkh.dtkace.source",
+  "website": "https://dexter-devkh.github.io/dexter-sources/?source=dtkace",
   "subtitle": "Official SideStore, Feather, and AltStore Source for DTKACE Plus.",
   "description": "High-performance curated iOS app: DTKACE Plus with YTKACE tweak engine & 12 modular extensions.",
   "tintColor": "#E36678",
@@ -11,10 +11,10 @@
     {
       "name": "DTKACE Plus",
       "bundleIdentifier": "com.google.ios.youtube",
-      "developerName": "DexterDevKH",
+      "developerName": "Dexter-DevKH",
       "subtitle": "Enhanced YouTube with YTKACE tweak engine & 12 modular extensions",
       "localizedDescription": "Official iOS release of DTKACE Plus featuring YTKACE, up to 4K media downloads, Picture-in-Picture, SponsorBlock, dislike restoration, and pure dark OLED mode.",
-      "iconURL": "https://raw.githubusercontent.com/DexterDevKH/dexter-sources/main/icons/dtkace.png",
+      "iconURL": "https://raw.githubusercontent.com/Dexter-DevKH/dexter-sources/main/icons/dtkace.png",
       "tintColor": "#E36678",
       "size": 138649412,
       "screenshots": {
@@ -59,7 +59,7 @@
           "version": "21.47.6",
           "date": "2026-11-24",
           "localizedDescription": "Version 21.47.6 release.",
-          "downloadURL": "https://github.com/DexterDevKH/DTKACE/releases/download/dtkaceplus-v1.1.9-21.47.6/DTKACEPlus_v1.1.9_21.47.6.ipa",
+          "downloadURL": "https://github.com/Dexter-DevKH/DTKACE/releases/download/dtkaceplus-v1.1.9-21.47.6/DTKACEPlus_v1.1.9_21.47.6.ipa",
           "size": 138649412,
           "minOSVersion": "15.0"
         },
@@ -67,7 +67,7 @@
           "version": "21.47.6",
           "date": "2026-11-23",
           "localizedDescription": "Version 21.47.6 release.",
-          "downloadURL": "https://github.com/DexterDevKH/DTKACE/releases/download/dtkaceplus-v1.1.8-21.47.6/DTKACEPlus_v1.1.8_21.47.6.ipa",
+          "downloadURL": "https://github.com/Dexter-DevKH/DTKACE/releases/download/dtkaceplus-v1.1.8-21.47.6/DTKACEPlus_v1.1.8_21.47.6.ipa",
           "size": 138605555,
           "minOSVersion": "15.0"
         },
@@ -75,7 +75,7 @@
           "version": "21.46.3",
           "date": "2026-11-16",
           "localizedDescription": "Version 21.46.3 release.",
-          "downloadURL": "https://github.com/DexterDevKH/DTKACE/releases/download/dtkaceplus-v1.1.8-21.46.3/DTKACEPlus_v1.1.8_21.46.3.ipa",
+          "downloadURL": "https://github.com/Dexter-DevKH/DTKACE/releases/download/dtkaceplus-v1.1.8-21.46.3/DTKACEPlus_v1.1.8_21.46.3.ipa",
           "size": 137209200,
           "minOSVersion": "15.0"
         }
@@ -88,8 +88,8 @@
       "identifier": "release-com-google-ios-youtube-dtkace-21-47-6",
       "caption": "Version 21.47.6 is now available with the latest features, enhancements, and iOS 18 fixes.",
       "tintColor": "#E36678",
-      "imageURL": "https://raw.githubusercontent.com/DexterDevKH/dexter-sources/main/icons/dtkace.png",
-      "url": "https://github.com/DexterDevKH/DTKACE/releases/tag/dtkaceplus-v1.1.8-21.47.6",
+      "imageURL": "https://raw.githubusercontent.com/Dexter-DevKH/dexter-sources/main/icons/dtkace.png",
+      "url": "https://github.com/Dexter-DevKH/DTKACE/releases/tag/dtkaceplus-v1.1.8-21.47.6",
       "date": "2026-11-23",
       "notify": true
     },
@@ -98,8 +98,8 @@
       "identifier": "release-com-google-ios-youtube-dtkace-21-46-3",
       "caption": "Version 21.46.3 is now available with the latest features, enhancements, and iOS 18 fixes.",
       "tintColor": "#E36678",
-      "imageURL": "https://raw.githubusercontent.com/DexterDevKH/dexter-sources/main/icons/dtkace.png",
-      "url": "https://github.com/DexterDevKH/DTKACE/releases/tag/dtkaceplus-v1.1.8-21.46.3",
+      "imageURL": "https://raw.githubusercontent.com/Dexter-DevKH/dexter-sources/main/icons/dtkace.png",
+      "url": "https://github.com/Dexter-DevKH/DTKACE/releases/tag/dtkaceplus-v1.1.8-21.46.3",
       "date": "2026-11-16",
       "notify": true
     },
@@ -108,8 +108,8 @@
       "identifier": "release-com-google-ios-youtube-dtkace-21-45-4",
       "caption": "Version 21.45.4 is now available with the latest features, enhancements, and iOS 18 fixes.",
       "tintColor": "#E36678",
-      "imageURL": "https://raw.githubusercontent.com/DexterDevKH/dexter-sources/main/icons/dtkace.png",
-      "url": "https://github.com/DexterDevKH/DTKACE/releases/tag/dtkaceplus-v1.1.5-21.45.4",
+      "imageURL": "https://raw.githubusercontent.com/Dexter-DevKH/dexter-sources/main/icons/dtkace.png",
+      "url": "https://github.com/Dexter-DevKH/DTKACE/releases/tag/dtkaceplus-v1.1.5-21.45.4",
       "date": "2026-11-09",
       "notify": true
     }

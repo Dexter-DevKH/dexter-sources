@@ -1,5 +1,5 @@
 /**
- * DexterDevKH Apps — Modern Bun Development & Preview Server
+ * Dexter-DevKH Apps — Modern Bun Development & Preview Server
  * Native Bun.serve() with on-demand TypeScript bundling, CORS support,
  * and live-reload WebSocket in development mode.
  */
@@ -170,7 +170,7 @@ const server = Bun.serve({
 console.log(`
 ╔════════════════════════════════════════════════════════════════════╗
 ║                                                                    ║
-║   ⚡ DexterDevKH Apps — Bun Web Portal                             ║
+║   ⚡ Dexter-DevKH Apps — Bun Web Portal                             ║
 ║   Mode:     ${isPreview ? 'Production Preview' : 'Development (Live-Reload)'}                       ║
 ║   Local:    http://${HOST}:${PORT}/                                   ║
 ║                                                                    ║

@@ -58,7 +58,7 @@ jobs:
         env:
           TOKEN: ${{ secrets.PAT || secrets.GITHUB_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.PAT || secrets.GITHUB_TOKEN }}
-          GITHUB_OWNER: "DexterDevKH"
+          GITHUB_OWNER: "Dexter-DevKH"
         run: |
           MAX_VER="${{ inputs.max_versions || '3' }}"
           MAX_NEWS="${{ inputs.max_news || '3' }}"

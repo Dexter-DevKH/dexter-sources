@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-DexterDevKH Source Updater
+Dexter-DevKH Source Updater
 ==========================
 Synchronizes GitHub Releases with SideStore & AltStore source manifests.
 Supports multiple apps, version sanitization, release body parsing, news item
@@ -30,7 +30,7 @@ logging.basicConfig(
 )
 logger = logging.getLogger("source_updater")
 
-GITHUB_OWNER = os.environ.get("GITHUB_OWNER", "DexterDevKH")
+GITHUB_OWNER = os.environ.get("GITHUB_OWNER", "Dexter-DevKH")
 DEFAULT_TOKEN = os.environ.get("TOKEN") or os.environ.get("GITHUB_TOKEN") or ""
 
 
@@ -51,7 +51,7 @@ class AppConfig:
     app_permissions: Dict[str, Any] = field(default_factory=lambda: {"entitlements": [], "privacy": {}})
 
 
-# Configured applications in DexterDevKH sources
+# Configured applications in Dexter-DevKH sources
 APP_CONFIGS: List[AppConfig] = [
     AppConfig(
         bundle_id="com.google.ios.youtube",
@@ -166,7 +166,7 @@ APP_CONFIGS: List[AppConfig] = [
 def make_request(url: str, token: str = "") -> urllib.request.Request:
     """Creates an authenticated or anonymous request for GitHub REST API."""
     req = urllib.request.Request(url)
-    req.add_header("User-Agent", "DexterDevKH-Source-Updater/2.0")
+    req.add_header("User-Agent", "Dexter-DevKH-Source-Updater/2.0")
     req.add_header("Accept", "application/vnd.github.v3+json")
     auth_token = token or DEFAULT_TOKEN
     if auth_token:
@@ -341,10 +341,10 @@ def generate_news_item(
     clean_ver = version.replace(".", "-")
     if "kace" in app_name.lower():
         news_id = f"release-{clean_bundle}-dtkace-{clean_ver}"
-        news_url = url or "https://dexterdevkh.github.io/dexter-sources/?source=dtkace"
+        news_url = url or "https://dexter-devkh.github.io/dexter-sources/?source=dtkace"
     else:
         news_id = f"release-{clean_bundle}-{clean_ver}"
-        news_url = url or f"https://dexterdevkh.github.io/dexter-sources/?app={bundle_id}"
+        news_url = url or f"https://dexter-devkh.github.io/dexter-sources/?app={bundle_id}"
 
     return {
         "title": f"{app_name} v{version} Released",

@@ -1,5 +1,5 @@
 /**
- * DexterDevKH Apps — Smooth Horizontal Scroll Engine for PC & Desktop
+ * Dexter-DevKH Apps — Smooth Horizontal Scroll Engine for PC & Desktop
  * Converts vertical mouse wheel to buttery 60fps horizontal momentum scrolling
  * and adds 1:1 mouse drag-to-scroll (grab-to-scroll).
  * Prevents vertical page and background scrolling.

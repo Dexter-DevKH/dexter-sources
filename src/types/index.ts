@@ -1,5 +1,5 @@
 /**
- * DexterDevKH Apps — Type Definitions
+ * Dexter-DevKH Apps — Type Definitions
  * Complete schema definitions for iOS Sideloading Source Manifests,
  * UI state, and client URL schemes.
  */

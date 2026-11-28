@@ -138,7 +138,7 @@ export class AppCard {
                             </span>
                         </div>
                         <div class="app-author-row">
-                            <span class="app-dev-name">${app.developerName || 'DexterDevKH'}</span>
+                            <span class="app-dev-name">${app.developerName || 'Dexter-DevKH'}</span>
                             <span class="meta-dot">&bull;</span>
                             <span class="app-category-tag ${category}">${categoryLabel}</span>
                         </div>

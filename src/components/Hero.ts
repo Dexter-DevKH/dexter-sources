@@ -5,10 +5,10 @@ export class Hero {
         const avatarImg = document.getElementById('heroAvatarImg') as HTMLImageElement | null;
         if (avatarImg) {
             avatarImg.src = 'icons/profile.png';
-            avatarImg.alt = 'DexterDevKH Apps';
+            avatarImg.alt = 'Dexter-DevKH Apps';
             avatarImg.onerror = () => {
                 avatarImg.onerror = null;
-                avatarImg.src = 'https://github.com/DexterDevKH.png';
+                avatarImg.src = 'https://github.com/Dexter-DevKH.png';
             };
         }
 

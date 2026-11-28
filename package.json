@@ -1,7 +1,7 @@
 {
   "name": "dexter-sources",
   "version": "2.0.0",
-  "description": "Official SideStore, Feather, AltStore, LiveContainer & TrollStore Repositories by DexterDevKH",
+  "description": "Official SideStore, Feather, AltStore, LiveContainer & TrollStore Repositories by Dexter-DevKH",
   "type": "module",
   "private": true,
   "scripts": {

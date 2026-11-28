@@ -1,5 +1,5 @@
 /**
- * DexterDevKH Apps — Modern Bun & TypeScript Orchestrator
+ * Dexter-DevKH Apps — Modern Bun & TypeScript Orchestrator
  * High-performance iOS sideloading source portal.
  */
 
