@@ -16,7 +16,7 @@
       "localizedDescription": "Official iOS release of DTLite Plus featuring ad-blocking, background playback, and SponsorBlock.",
       "iconURL": "https://raw.githubusercontent.com/Dexter-DevKH/dexter-sources/main/icons/dtlite.png",
       "tintColor": "#007AFF",
-      "size": 154775574,
+      "size": 154775587,
       "screenshots": {
         "iphone": [
           {
@@ -76,26 +76,10 @@
       "versions": [
         {
           "version": "21.47.6",
-          "date": "2026-11-24",
+          "date": "2026-11-28",
           "localizedDescription": "Version 21.47.6 release.",
           "downloadURL": "https://github.com/Dexter-DevKH/DTLite/releases/download/ytp-v6.0-21.47.6/DTLitePlus_v6.0_21.47.6.ipa",
-          "size": 154775574,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "21.45.4",
-          "date": "2026-11-09",
-          "localizedDescription": "Version 21.45.4 release.",
-          "downloadURL": "https://github.com/Dexter-DevKH/DTLite/releases/download/ytp-v6.0-21.45.4/DTLitePlus_v6.0_21.45.4.ipa",
-          "size": 151990416,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "21.47.6",
-          "date": "2026-11-25",
-          "localizedDescription": "Version 21.47.6 release.",
-          "downloadURL": "https://github.com/Dexter-DevKH/DTLite/releases/download/ytp-v1.1.9-21.47.6/DTLitePlus_v1.1.9_21.47.6.ipa",
-          "size": 138957105,
+          "size": 154775587,
           "minOSVersion": "16.0"
         }
       ]
