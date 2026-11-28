@@ -92,7 +92,7 @@
       "localizedDescription": "Official iOS release of DTMusicUltimate (DexTube Music) featuring background audio, ad-free listening, and lossless presets.",
       "iconURL": "https://raw.githubusercontent.com/Dexter-DevKH/dexter-sources/main/icons/dtmusicultimate.png",
       "tintColor": "#FF2D55",
-      "size": 110309111,
+      "size": 110309112,
       "screenshots": {
         "iphone": [
           {
@@ -132,26 +132,10 @@
       "versions": [
         {
           "version": "9.47.2",
-          "date": "2026-11-22",
+          "date": "2026-11-28",
           "localizedDescription": "Version 9.47.2 release.",
           "downloadURL": "https://github.com/Dexter-DevKH/DTMusicUltimate/releases/download/dtm-9.47.2/DTMusicUltimate_9.47.2.ipa",
-          "size": 110309111,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "9.46.3",
-          "date": "2026-11-17",
-          "localizedDescription": "Version 9.46.3 release.",
-          "downloadURL": "https://github.com/Dexter-DevKH/DTMusicUltimate/releases/download/dtm-9.46.3/DTMusicUltimate_9.46.3.ipa",
-          "size": 109531568,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "9.45.2",
-          "date": "2026-11-11",
-          "localizedDescription": "Version 9.45.2 release.",
-          "downloadURL": "https://github.com/Dexter-DevKH/DTMusicUltimate/releases/download/dtm-9.45.2/DTMusicUltimate_9.45.2.ipa",
-          "size": 107029656,
+          "size": 110309112,
           "minOSVersion": "16.0"
         }
       ]
